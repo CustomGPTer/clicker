@@ -12,6 +12,42 @@
 
 Clicker taps for you: one spot again and again, a sequence of taps, swipes and drawn paths, or a replay of what you just did. Smart triggers tap when an image or colour appears. A floating panel, schedules, a Quick Settings tile and a widget, with volume-down to stop. No internet permission, no adverts, no account and no tracking.
 
+### Five modes
+
+- **Single target:** Tap one spot again and again, as fast as every 10 ms.
+- **Multi target:** A sequence of taps in order, each with its own wait, press time and repeat count.
+- **Swipe:** Straight swipes, paths you draw with your finger, and multi-finger taps.
+- **Record:** Use the screen as normal while Clicker records your taps and swipes, then replay them with the same timing.
+- **Smart triggers:** Box an image or pick a colour, and Clicker taps when it appears, where it appears or on a spot you choose.
+
+### The floating panel
+
+- **Docks and shrinks:** Snaps to either edge, shrinks to a bubble, and has adjustable size and see-through level.
+- **Live count:** Clicks and run time while it runs, with a spinning bubble when minimised.
+- **Dry run:** Shows where and when it will tap, without tapping.
+- **Pixel-perfect:** Drag with a magnifier and crosshair, or type X and Y and nudge a pixel at a time.
+
+### Stop when you want
+
+- **Stop rules:** Run until you stop it, for an amount of time, for a number of cycles, or until a set time.
+- **Safety stops:** Stops when the screen locks or the battery runs low, if you choose.
+- **Emergency stop:** Volume down, a shake, the notification, the Quick Settings tile or the panel.
+- **Device guard:** Warns below 40 ms and never goes faster than 10 ms, so your phone doesn't freeze.
+
+### Scripts and schedules
+
+- **Script library:** Name, colour, favourite, duplicate, reorder and search your scripts.
+- **Share and back up:** Send a script as a file, or back up everything and restore it on another phone.
+- **Auto-load:** Open the right script automatically when a chosen app opens. Off until you turn it on.
+- **Schedules:** Start a script at a set time on chosen days. If the phone is locked, Clicker waits for you to unlock it.
+
+### Made to feel natural
+
+- **Humanise:** Random position and timing so taps look less robotic.
+- **Rotation aware:** Scripts remember portrait or landscape and scale to other screen sizes.
+- **Widget and tile:** Run or stop your favourite script from the home screen or the pull-down panel.
+- **Practice target:** A 30-second practice screen with a live counter, so you see it working straight away.
+
 ## Download the Clicker APK
 
 - **Official download:** [torusapps.com/clicker](https://torusapps.com/clicker/), with the app's screens, release notes and privacy X-ray.
