@@ -1,10 +1,14 @@
-Clicker 1.0.2
+Clicker 1.0.3 fixes 31 faults found in a full check of the app.
 
-- Full error check of the app, with fixes.
-- Smart trigger: an image box dragged off the edge of the screenshot no longer crashes the panel.
-- Imported or damaged scripts are repaired when they load, so they can't crash a run.
-- "Add a finger" keeps the changes already made in Click settings.
-- The home-screen widget opens the app straight away when setup isn't finished.
-- Schedules are re-set after the clock, time zone or exact-alarm permission changes.
+- One stop ends everything, including a run that is still counting down.
+- Time limits are checked before every tap, and only taps your phone really made are counted.
+- A schedule that comes due during another run waits its turn. You can turn this off in Settings.
+- Smart triggers search the whole screen, and stop with a message if the screen can't be seen.
+- The home-screen widget and quick tile start and stop the script they show.
+- Imported scripts arrive with their schedules and automatic starts turned off, after showing you what's in the file.
+- A failed save keeps your last good copy, and unsaved work is never dropped without asking.
+- Recording can pass your touches on to the app underneath.
+- The panel fits small and sideways screens.
 
+Installs over the earlier version and keeps everything. No new permissions.
 Developed by Jonathan Jackson. More at https://torusapps.com/clicker/
