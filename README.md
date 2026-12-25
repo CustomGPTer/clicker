@@ -47,6 +47,7 @@ Clicker taps for you: one spot again and again, a sequence of taps, swipes and d
 - **Rotation aware:** Scripts remember portrait or landscape and scale to other screen sizes.
 - **Widget and tile:** Run or stop your favourite script from the home screen or the pull-down panel.
 - **Practice target:** A 30-second practice screen with a live counter, so you see it working straight away.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ## Download the Clicker APK
 
